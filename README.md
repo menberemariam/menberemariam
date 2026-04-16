@@ -1,4 +1,4 @@
-👋 Hi, I’m Menberemariyam Teshome Asrat
+👋 Hi, I’m Menberemariam Teshome Asrat
 
 I’m a Full-Stack Software Engineer 
 I enjoy building scalable web applications, mobile applications across platforms, desktop applications and user-centered digital products.
@@ -30,6 +30,7 @@ I enjoy building scalable web applications, mobile applications across platforms
 * Firestore
 * NestJS
 * Shellscript
+* MongoDB
 
 🛠️Design Version:
 * Git & GitHub
