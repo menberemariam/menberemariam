@@ -25,7 +25,7 @@ Backend & Full-Stack Software Engineer | AI Integration
 
 [![My Skills](https://skillicons.dev/icons?i=react,nextjs,flutter,androidstudio,tailwind)](https://skillicons.dev)
 
-[![My Skills](https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,docker,git,github,linux)](https://skillicons.dev) 
+[![My Skills](https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,docker,git,github)](https://skillicons.dev) 
 ## 👨‍💻 About Me
 
 I'm a Computer Science student and software developer focused on
