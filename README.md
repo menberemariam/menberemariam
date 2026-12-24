@@ -5,13 +5,27 @@ Backend & Full-Stack Software Engineer | AI Integration
 </h3>
 
 <p align="center">
-  <a href="https://personal-portfolio-rho-five-24.vercel.app/">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/menberemariyam">LinkedIn</a> •
-  <a href="mailto:menberemariam123@gmail.com">Email</a>
+  <a href="mailto:menberemariam123@gmail.com">
+    <img src="https://img.shields.io/badge/Email-menberemariam123-0F62FE?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://personal-portfolio-rho-five-24.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=flat-square&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/menberemariyam">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/menberemariam">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white"/>
+  </a>
 </p>
-
 ---
+## 🛠️ Tech Stack
 
+[![My Skills](https://skillicons.dev/icons?i=typescript,javascript,python,java,nodejs,nestjs,express,fastapi)](https://skillicons.dev)
+
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,flutter,androidstudio,tailwind)](https://skillicons.dev)
+
+[![My Skills](https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,docker,git,github,linux)](https://skillicons.dev) 
 ## 👨‍💻 About Me
 
 I'm a Computer Science student and software developer focused on
